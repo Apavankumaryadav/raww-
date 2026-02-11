@@ -1,0 +1,56 @@
+{
+    padding:
+}
+.main-continer{
+        width:auto;
+        background: linear-gradient(90deg,#91340f ,#0c0cd5);
+        height: 650px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    
+}
+
+h1{
+     padding:20px;
+     color:rgb(11, 157, 121);
+     font-weight: bolder;
+     text-align: center;
+}
+.logo{
+    width: 50px;
+    height: 100px;
+    background-image: url("https://github.com/Apavankumaryadav/blob/main/RAWW%20FARMS.jpg?raw=true");
+    background-image: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+.logo:hover{
+  transform: translateY(3px);
+}
+.status{
+     padding:20px;
+     color:rgb(13, 11, 11);
+     font-weight: bolder;
+     text-align: center;
+     padding-top: 20px;
+
+}
+
+button{
+    margin-top:20px;
+    padding:7px;
+    border-radius: 5px;
+    color: rgb(32, 30, 31);
+    font-weight: bolder;
+    background:linear-gradient(90deg,#1f14bb,#e54809);
+ 
+    
+}
+ button:hover{
+    transform: translateY(2px)
+ }
+
